@@ -75,6 +75,8 @@ Archive checksum signatures are not macOS notarization or Windows Authenticode s
 
 ## 5. Install and test the actual binary
 
+An automated installer is being prepared at `https://envault.strawhatdevs.com/install.sh` for macOS/Linux and `https://envault.strawhatdevs.com/install.ps1` for Windows. Do not advertise these endpoints until the installer deployment and a compatible published release have been verified. Windows ARM support uses the x64 verifier under Windows 11 emulation. The manual verification and installation procedure below remains available.
+
 Choose your OS and architecture (`uname -m` on Unix; `$env:PROCESSOR_ARCHITECTURE` on Windows). macOS/Linux x86_64 uses `amd64`; aarch64/arm64 uses `arm64`. Example Linux user installation after verification:
 
 ```sh
